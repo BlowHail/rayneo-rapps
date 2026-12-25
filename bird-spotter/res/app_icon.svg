@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <title>BirdSpotter</title>
+  <rect width="80" height="80" rx="22" fill="#0F3528"/>
+  <circle cx="40" cy="40" r="30" fill="#174D3A"/>
+  <path d="M22 49C22 36 31 27 43 27C49 27 53 30 56 33L63 32L57 38C57 48 48 56 36 56H26L20 60L24 53C22.7 51.8 22 50.5 22 49Z" fill="#7CE8B5"/>
+  <circle cx="48" cy="35" r="2.6" fill="#0D2B20"/>
+  <path d="M56 22C60 24.5 62.5 28 63 32" fill="none" stroke="#C8FFE6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 16C65.5 19.5 69 24.5 69.5 30" fill="none" stroke="#7CE8B5" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+</svg>

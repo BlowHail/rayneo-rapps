@@ -1,0 +1,8 @@
+{
+  "app_name": "BirdSpotter",
+  "ready_hint": "Tap Start to listen for birds",
+  "btn_start": "Identify",
+  "btn_stop_now": "Send Now",
+  "btn_cancel": "Cancel",
+  "btn_retry": "Identify Again"
+}

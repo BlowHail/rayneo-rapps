@@ -1,0 +1,8 @@
+{
+  "app_name": "听声识鸟",
+  "ready_hint": "按确认开始录制鸟声并识别",
+  "btn_start": "开始识鸟",
+  "btn_stop_now": "立即识别",
+  "btn_cancel": "取消",
+  "btn_retry": "再次识鸟"
+}
